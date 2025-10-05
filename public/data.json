@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1001,
+    "title": "Login issue",
+    "description": "User cannot log in with correct credentials.",
+    "customer": "Alice Johnson",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "09/20/2025"
+  },
+  {
+    "id": 1002,
+    "title": "Payment failed",
+    "description": "Payment gateway returns error code 502.",
+    "customer": "Bob Smith",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "09/21/2025"
+  },
+  {
+    "id": 1003,
+    "title": "Feature request: Dark mode",
+    "description": "Customer requests dark mode for the dashboard.",
+    "customer": "Charlie Brown",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "09/18/2025"
+  },
+  {
+    "id": 1004,
+    "title": "Error 404 on report page",
+    "description": "Reports page returns 404 when accessed from mobile.",
+    "customer": "Diana Prince",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "09/19/2025"
+  },
+  {
+    "id": 1005,
+    "title": "Email notifications not received",
+    "description": "User does not receive email notifications for updates.",
+    "customer": "Ethan Hunt",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "09/22/2025"
+  },
+  {
+    "id": 1006,
+    "title": "App crashes on startup",
+    "description": "Mobile app crashes immediately after launch.",
+    "customer": "Fiona Gallagher",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "09/20/2025"
+  },
+  {
+    "id": 1007,
+    "title": "Typo on homepage",
+    "description": "There is a spelling error in the main banner text.",
+    "customer": "George Michael",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "09/17/2025"
+  },
+  {
+    "id": 1008,
+    "title": "Unable to reset password",
+    "description": "Reset password link is not working for some users.",
+    "customer": "Hannah Montana",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "09/21/2025"
+  },
+  {
+    "id": 1009,
+    "title": "Slow loading dashboard",
+    "description": "Dashboard takes more than 10 seconds to load.",
+    "customer": "Ian Somerhalder",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "09/19/2025"
+  },
+  {
+    "id": 1010,
+    "title": "Incorrect invoice amount",
+    "description": "Invoice shows wrong total after discount applied.",
+    "customer": "Julia Roberts",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "09/23/2025"
+  },
+  {
+    "id": 1011,
+    "title": "UI overlapping elements",
+    "description": "Buttons overlap on smaller screen sizes.",
+    "customer": "Kevin Hart",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "09/20/2025"
+  },
+  {
+    "id": 1012,
+    "title": "Export CSV not working",
+    "description": "Export functionality returns empty CSV files.",
+    "customer": "Laura Croft",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "09/22/2025"
+  },
+  {
+    "id": 1013,
+    "title": "Forgot to attach file",
+    "description": "User uploaded email without required attachment.",
+    "customer": "Michael Scott",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "09/18/2025"
+  },
+  {
+    "id": 1014,
+    "title": "Two-factor authentication error",
+    "description": "2FA codes not accepted for some users.",
+    "customer": "Nina Dobrev",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "09/21/2025"
+  },
+  {
+    "id": 1015,
+    "title": "Profile picture not uploading",
+    "description": "User cannot upload profile pictures larger than 2MB.",
+    "customer": "Oscar Isaac",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "09/23/2025"
+  }
+]
